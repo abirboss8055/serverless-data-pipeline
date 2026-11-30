@@ -2,36 +2,36 @@
   {
     "name": "ECC",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "stars": 312568,
+    "stars": 313109,
     "url": "https://github.com/affaan-m/ECC",
-    "fetched_at": "2026-11-29T04:20:01.996Z"
+    "fetched_at": "2026-11-30T04:52:15.159Z"
   },
   {
     "name": "react",
     "description": "The library for web and native user interfaces.",
-    "stars": 252892,
+    "stars": 252954,
     "url": "https://github.com/react/react",
-    "fetched_at": "2026-11-29T04:20:01.997Z"
+    "fetched_at": "2026-11-30T04:52:15.159Z"
   },
   {
     "name": "ponytail",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 200906,
+    "stars": 201594,
     "url": "https://github.com/DietrichGebert/ponytail",
-    "fetched_at": "2026-11-29T04:20:01.997Z"
+    "fetched_at": "2026-11-30T04:52:15.159Z"
   },
   {
     "name": "javascript-algorithms",
     "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-    "stars": 196766,
+    "stars": 196769,
     "url": "https://github.com/trekhleb/javascript-algorithms",
-    "fetched_at": "2026-11-29T04:20:01.997Z"
+    "fetched_at": "2026-11-30T04:52:15.159Z"
   },
   {
     "name": "CS-Notes",
     "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
-    "stars": 186610,
+    "stars": 186616,
     "url": "https://github.com/CyC2018/CS-Notes",
-    "fetched_at": "2026-11-29T04:20:01.997Z"
+    "fetched_at": "2026-11-30T04:52:15.159Z"
   }
 ]
